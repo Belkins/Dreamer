@@ -1,0 +1,7 @@
+{
+  "name": "Oneiric",
+  "description": "A multi-modal AI dream journal that transcribes, visualizes, and interprets your dreams using Jungian psychology.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
